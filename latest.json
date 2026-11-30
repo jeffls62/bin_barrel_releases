@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "date": "2026-11-30",
-  "notes": "**Fedora package**: `Bin_and_Barrel_1.0.2_x86_64.rpm` is published with each release (`sudo dnf install` it once); an .rpm install updates itself when the app starts, asking for the administrator password in the system's own window (cancelling keeps the old version; About shows the update log). **Linux uses the computer's own Python 3** (your decision, Nov 30): only Windows carries Python now, so the AppImage is much smaller; the .rpm and .deb depend on `python3` and `python3-openpyxl`, and on Arch / CachyOS the AppImage needs `python` and `python-openpyxl` (openpyxl only for the Excel downloads; the message says how to install it). **Windows automatic update fixed** - 1.0.1 started its update script without a console, so PowerShell quit before running the installer and the app never came back as the new version (seen on WinBoat). It now runs with a hidden console of its own, writes each step and the installer's result to `%TEMP%\\bin_barrel_update\\update.log`, and About shows that log; after a skipped or failed update, About (and Settings \u2192 Updates) offers **Install <version> now**. **The keg fixes the old browser page had, now in the app:** **Add a past keg** (Keg ledger and each tap's history; or click a row on Unassigned pours and the form is filled in from those pours) - optionally a keg from the cooler (keeps its number, leaves the cooler) or a run split into one keg per size; in the keg editor, **Use a keg from the cooler** (the import put a keg on tap by itself but the real keg was waiting in the cooler: its cost, size and details are copied over and the duplicate removed), **Undo tapping** (a mistaken swap: the keg goes back to the cooler and the one it replaced goes back on tap) and **Delete this keg** (entered by mistake: its pours show as unassigned); **Swap** asks when it happened (now, unless earlier). **Settings \u2192 Updates**: this app's last update and its log; connected to Bin & Barrel Server, its version and last check, automatic server updates on/off, Check now and Install on the server now. Nothing counts differently: these are the engine's existing requests. **The Bin & Barrel User Guide** (Information Mapping, with screenshots of the demo data; generated from `docs/user-guide/`) replaces Keg Inventory Manager's guide in the app: a **User guide** button on the tap wall opens it in the computer's PDF viewer, Data & system saves a copy, and Bin & Barrel Server serves it at `/guide.pdf`.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.2",
+  "notes": "**The app asks before it updates** (your request, Nov 30: someone may be in a hurry). At start, a newer version gives \"Bin & Barrel 1.0.x is available\" with what's new in it and what this app lacks until it updates (also when the PMB server already runs a newer version); **Update now** installs it as before, **Later** carries on with this version and asks again at the next start, and About or Settings \u2192 Updates installs it any time. Nobody answering changes nothing. Bin & Barrel Server on the PMB server still updates itself after the nightly import without asking. Fedora: the question says the password comes next. New request `update_install`; `update_at_start` now only checks. **Tap wall: days to best-by, coloured** (your request, Nov 30): the top right of each tap is now the days until the keg's best-by date (tapped + the beer's freshness days, Planning settings) instead of \"~N days left\", as white text on its colour - green when at its recent pace it sells out before then, yellow when at risk (it runs out within 3 days of its best-by, or 10% of its freshness days if more, or it hasn't poured lately), red when it won't, or \"N days past best-by\" once past it; pointing at it gives the dates, pointing at the level bar when it runs out. The \"past fresh\" and \"stale risk\" badges are gone (the colour says it). **Running out: the % left bar is the colour** (your request, Nov 30) - **Plan for [10] days** and **Nearly out: +[50] %** at the top of the tap wall (kept on each computer): red when the keg empties within the plan days at its recent pace (or is empty already), yellow when nearly out (within the plan days + the %), green otherwise; the bar reads e.g. \"19% left \u00b7 6 days to empty\". A strip under the fields lists the red and yellow kegs, soonest first, each with its spare or open order, or \"nothing ordered\" (solid: the one to buy); clicking one opens that tap, and **Ordering\u2026** opens the ordering assistant. The bar used to be coloured by % left only. **Clicking a tap: a suggested sale price** - its window gives the same verdict as the tap's colour, at the same recent pace: green, no sale needed; red, it won't sell out by its best-by date, and the sale price per ounce (and per 16 oz pour) that would; yellow (at risk), a smaller sale for a safer finish. The price assumes 1% more ounces for each 1% off (the What-if planner's default) and never goes below the beer's cost; a button opens the What-if planner to try others. Above it, **why the bar has its colour** (days to empty against Plan for / Nearly out, and whether a spare or an order covers it). Under it, **how it's selling**: this keg's poured and left, its recent pace against its pace since tapped (steady, picking up or slowing down), the beer's usual week, and its earlier kegs (how many, how long they lasted, how many stayed on past their freshness days).",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.3",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.2_x64-setup.exe",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.2/Bin_and_Barrel_1.0.2_x64-setup.exe",
-      "size": 14019640,
-      "sha256": "2af985065c78385115e6df0fcaae66b4b0394e070b80491b3b02dcf11624947a"
+      "name": "Bin_and_Barrel_1.0.3_x64-setup.exe",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.3/Bin_and_Barrel_1.0.3_x64-setup.exe",
+      "size": 14075554,
+      "sha256": "efeac88a4b66996b6ecd15301eecbd1781ddee5663da4293a3c61e39b1256f57"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.2_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.2/Bin_and_Barrel_1.0.2_amd64.AppImage",
-      "size": 84920824,
-      "sha256": "4f97f08202d7eec45f5a4f8445ead6b476747dcf35c7ebda926287868581517f"
+      "name": "Bin_and_Barrel_1.0.3_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.3/Bin_and_Barrel_1.0.3_amd64.AppImage",
+      "size": 84978168,
+      "sha256": "a1efe62e402111e0d7ea7cc5207c3dab8ba523946073d34aaf28898521f380f7"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.2_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.2/Bin_and_Barrel_1.0.2_x86_64.rpm",
-      "size": 6335587,
-      "sha256": "3ae271b301750af8eb2d383c64ac1019b9efd94426db748aefeefcec125b7aa4"
+      "name": "Bin_and_Barrel_1.0.3_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.3/Bin_and_Barrel_1.0.3_x86_64.rpm",
+      "size": 6395489,
+      "sha256": "83e2c685ff3fa11f80e8625115f142ce603d47fe85f4671dae2f97cc088f425b"
     }
   }
 }
