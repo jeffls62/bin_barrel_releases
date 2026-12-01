@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "date": "2026-12-01",
-  "notes": "**The dock** (your choice, tried on the ui/docked-menus branch, Nov 30): the buttons along the top of the tap wall are replaced by a dock floating at the bottom centre, as on Fedora: coloured icons (Fluent Emoji Flat, MIT, bundled in desktop/ui/src/icons) for Receive kegs, Cooler, Keg ledger, Ordering \u00b7 What-if planner, Planning, Sales trends, Supplier costs, Waste watch, Month-End \u00b7 Settings, and **\u22ef More** for the other windows, Refresh from the backup, Connect to\u2026, Legend, User guide, About and **Exit Bin & Barrel**. Pointing at an icon gives its name; a dot under it means that window is open. Windows still open separately. **What-if prices preview live on the tap wall**: while a What-if window changes a beer's price, that tap is outlined dashed with its best-by and run-out colours at the new pace (the scenario's Ounces fall assumption, else 1% more ounces for each 1% off) and a line saying what changes; Reset or closing the window ends it; nothing real changes. **Show: All taps / Needing attention** on the tap wall: only taps whose bar or best-by pill is red or yellow, and empty taps (kept per computer). **Exiting**: closing the tap wall, More \u2192 Exit Bin & Barrel, or Ctrl+Q in any window closes every window and exits (before, each window had to be closed). New test test_quit.mjs. User guide: The Dock, The \u22ef More Menu and Previewing on the Tap Wall.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.4",
+  "notes": "**Tap wall colours** (your choice, Dec 1, after 28 of 29 taps showed as needing attention on your data): the best-by pill is **red only once the keg is past its best-by date**; still fresh but it won't sell out in time at its recent pace (it was red), only just (at risk), or not pouring lately is **yellow**; green unchanged. **An empty keg has no best-by pill** (its bar already says Empty in red; an empty keg left on a tap counted hundreds of days past best-by). **Needing attention** shows only taps with a red bar (empties within Plan for, or empty), a red pill (past best-by) or no keg; yellow shows under All taps, and a line under the cards says how many taps are not shown, with Show all taps. A tap's window: \"Won't sell out in time\" and its suggested sale price are now on yellow; an empty keg gives only why its bar is red. **The Ordering\u2026 button under the run-out strip is gone** (the dock's cart opens Ordering). **The dock is a strip along the bottom of the tap wall** (your choice, Dec 1) instead of floating over the last row of taps. Nothing counts differently: only colours and which taps the switch shows.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.5",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.4_x64-setup.exe",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.4/Bin_and_Barrel_1.0.4_x64-setup.exe",
-      "size": 14094031,
-      "sha256": "74e3a1900537748f3a35b953e59c12989a3776b781554f8fbbe1294e4f3b1d4b"
+      "name": "Bin_and_Barrel_1.0.5_x64-setup.exe",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.5/Bin_and_Barrel_1.0.5_x64-setup.exe",
+      "size": 14029184,
+      "sha256": "f3bd145dfe3536aa5fe51d1426fd0752e7dfe9196f16d9ca888fc2d24130597a"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.4_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.4/Bin_and_Barrel_1.0.4_amd64.AppImage",
-      "size": 85002744,
-      "sha256": "0e631a8258b4306289df98151d3eff67ff6f1a11fcda76b69b6b88455fe38838"
+      "name": "Bin_and_Barrel_1.0.5_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.5/Bin_and_Barrel_1.0.5_amd64.AppImage",
+      "size": 84937208,
+      "sha256": "10c413f57de3cca65c042b87b1c7f66e3193501902f3bf5865bb8f13756bdcc6"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.4_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.4/Bin_and_Barrel_1.0.4_x86_64.rpm",
-      "size": 6414248,
-      "sha256": "258b5a1d9ace72d185f0c199f12bf556a3f352bcdd9f514c0607bbe87ca40576"
+      "name": "Bin_and_Barrel_1.0.5_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.5/Bin_and_Barrel_1.0.5_x86_64.rpm",
+      "size": 6346988,
+      "sha256": "22496ccd2e439e69945482ae335997ea033a6ba54a34af7ab9f448eab409e1d4"
     }
   }
 }
