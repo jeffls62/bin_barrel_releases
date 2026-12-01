@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "date": "2026-12-01",
-  "notes": "**Tap wall colours** (your choice, Dec 1, after 28 of 29 taps showed as needing attention on your data): the best-by pill is **red only once the keg is past its best-by date**; still fresh but it won't sell out in time at its recent pace (it was red), only just (at risk), or not pouring lately is **yellow**; green unchanged. **An empty keg has no best-by pill** (its bar already says Empty in red; an empty keg left on a tap counted hundreds of days past best-by). **Needing attention** shows only taps with a red bar (empties within Plan for, or empty), a red pill (past best-by) or no keg; yellow shows under All taps, and a line under the cards says how many taps are not shown, with Show all taps. A tap's window: \"Won't sell out in time\" and its suggested sale price are now on yellow; an empty keg gives only why its bar is red. **The Ordering\u2026 button under the run-out strip is gone** (the dock's cart opens Ordering). **The dock is a strip along the bottom of the tap wall** (your choice, Dec 1) instead of floating over the last row of taps. Nothing counts differently: only colours and which taps the switch shows.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.5",
+  "notes": "**Month-End: a month is complete once a backup taken after it is imported** (your report, Dec 1: no sales on Nov 30 kept November \"incomplete\"). Each import now records when its PourMyBev backup was taken (from its name, e.g. `2026-12-01_00-44`, or for a backup in the server's folder the file's time; an uploaded copy without a dated name records nothing), in the new column `sync_state.backup_taken`; Month-End counts a month as complete when that time or any pour is after the month ended, and its warning says when the newest backup was taken. Nothing counts differently. **Bin & Barrel Server catches up a missed import when it starts** (seen at the switch-over: set up after the 01:30 import window, it waited a whole day): if PourMyBev's newest backup is not the one imported last, it imports it 20 seconds after starting and makes the database copy and zip for Google Drive, as at night; a backup less than 10 minutes old is left for the nightly import. **Closing a What-if window always ends its preview on the tap wall** (your request, Dec 1): the app itself now tells the tap wall when a What-if window is gone, instead of relying on the window's own goodbye message as it closes; minimized, the preview stays (so the wall shows a What-if is open). The user guide now calls the button **Clear changes**, as on screen (it said Reset). New engine test `desktop/tests/test_catchup.py` (run by run_all.sh); test_whatif closes What-if windows with their \u2715. Docs: INSTALL.md part 4, the rehearsal and hand-over notes say what the switch-over taught (uninstall through appwiz.cpl; its settings file goes; download the installer on the server; connect to the demo data to reach the set-up).",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.6",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.5_x64-setup.exe",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.5/Bin_and_Barrel_1.0.5_x64-setup.exe",
-      "size": 14029184,
-      "sha256": "f3bd145dfe3536aa5fe51d1426fd0752e7dfe9196f16d9ca888fc2d24130597a"
+      "name": "Bin_and_Barrel_1.0.6_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.6/Bin_and_Barrel_1.0.6_x64-setup.exe",
+      "size": 14027958,
+      "sha256": "c81a0ae7751d6e50faa0d870bc171d81095cd60a4f6b1e05d0524ada514e0095"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.5_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.5/Bin_and_Barrel_1.0.5_amd64.AppImage",
-      "size": 84937208,
-      "sha256": "10c413f57de3cca65c042b87b1c7f66e3193501902f3bf5865bb8f13756bdcc6"
+      "name": "Bin_and_Barrel_1.0.6_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.6/Bin_and_Barrel_1.0.6_amd64.AppImage",
+      "size": 84933112,
+      "sha256": "2b5c8734d598eeac1224bd56cca7a0adba2994bfc406360bd65e8fee1f911704"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.5_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.5/Bin_and_Barrel_1.0.5_x86_64.rpm",
-      "size": 6346988,
-      "sha256": "22496ccd2e439e69945482ae335997ea033a6ba54a34af7ab9f448eab409e1d4"
+      "name": "Bin_and_Barrel_1.0.6_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.6/Bin_and_Barrel_1.0.6_x86_64.rpm",
+      "size": 6344852,
+      "sha256": "223b7ff4ca3f3a5ba2045ade41fa407d3812b48d9e4653c56304bae197e940fb"
     }
   }
 }
