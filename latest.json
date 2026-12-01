@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "date": "2026-12-01",
-  "notes": "**Bin & Barrel Server's self-update fixed** (your report, Dec 1: \"stopped with code 2\" on the PMB server). The server ran the Windows installer from inside its own Python, so the installer couldn't replace that Python and its files while they ran, and gave up (nothing was changed; the server kept running). Now the server checks the download, copies the database and keeps its engine for a roll-back as before, then hands over to a script that runs on its own (outside the server task, or as the one-time task \"Bin and Barrel Update\" where Windows doesn't allow that): it stops the task \"Bin and Barrel Server\", waits for this installation's programs to stop (and closes an open Bin & Barrel window), runs the installer silently, notes that the new version must prove it starts, and starts the server task again - also when something failed. Every step goes into `C:\\ProgramData\\BinBarrel\\server_update.log`. The PMB server needs one install by hand to get this version (its 1.0.5 has the old way). New: desktop/tests/test_server_update.py (run by run_all.sh) and the workflow **Server update check** (build-desktop.yml, which replaces the old preview build), which runs the whole update on a GitHub Windows machine.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.9",
+  "notes": "**Unassigned pours: Why it isn't counted** (your request, Dec 1): a new column says, for a run next to a keg of the same beer (that tap or the same controller, within 3 days), why its pours don't count - the keg was tapped after the run's first pour, came off before its last pour, or covers those times under another PLU - with one button for the fix (move Tapped / Came off, or give the keg this PLU; for a PLU mismatch also Add a past keg). Each fix asks first and is refused with the clash message if another keg was on that tap. **Combine two kegs that were one** (your request, Dec 1: kegs 19 and 38): keg editor \u2192 Combine with another keg (same tap and PLU) \u2192 the kept keg covers both times with both kegs' pours and keeps its own cost and details; the other is removed (new request `/api/combine_kegs`; refused for a moved keg or the other keg's credit). Nothing counts differently. test_kegfix covers both; user guide: Unassigned Pours, Combining Two Kegs.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.10",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.9_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.9/Bin_and_Barrel_1.0.9_x64-setup.exe",
-      "size": 14048509,
-      "sha256": "059818bf3efe1e9c8ba81d81736a745d16b0505b59460bf653f06415aad57915"
+      "name": "Bin_and_Barrel_1.0.10_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.10/Bin_and_Barrel_1.0.10_x64-setup.exe",
+      "size": 14058740,
+      "sha256": "5fd4b65cfed84cc7bbb80a617b4806a1c53d9c2cc2b14463f2c8dda8c3d0ab18"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.9_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.9/Bin_and_Barrel_1.0.9_amd64.AppImage",
-      "size": 84949496,
-      "sha256": "68109c1c1a6ee57b30e129ce19276105659eafcb0d13feb96ba204a0465960a4"
+      "name": "Bin_and_Barrel_1.0.10_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.10/Bin_and_Barrel_1.0.10_amd64.AppImage",
+      "size": 84965880,
+      "sha256": "d754c9367c2cdb76f59297c0c4f5319c51b73678237d5de250dd62e63c810196"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.9_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.9/Bin_and_Barrel_1.0.9_x86_64.rpm",
-      "size": 6363855,
-      "sha256": "e4387ea5f58ac3e0eab566effe289a000c5d6766b964099efa1979e3d9cc4c9f"
+      "name": "Bin_and_Barrel_1.0.10_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.10/Bin_and_Barrel_1.0.10_x86_64.rpm",
+      "size": 6381783,
+      "sha256": "83aff6af95c4824c4223abeb4f2b8cc45773cb27baacfe3e0547a2484567b61e"
     }
   }
 }
