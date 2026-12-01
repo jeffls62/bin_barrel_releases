@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "date": "2026-12-01",
-  "notes": "**Add a past keg** (your requests, Dec 1, entering old kegs from Month-End reports): **Find a beer we've had** - type part of a name or a PLU and pick the beer; PLU, name, brewery, category and price fill in from PourMyBev's product list and size, cost and distributor from that beer's most recent keg (shaded until changed), so a keg no longer has to be received first. **Dates you can type** everywhere (dates.ts): every date and date-and-time field is a text box that takes 10/30/2026, 10/30/26 4:15 pm or 2026-10-30 16:15, shows \"10/30/2026 4:15 PM\", and has a \ud83d\udcc5 button for the picker; a form refuses a date it can't read and says which. **A clash with another keg says what to change**: the message names that keg, when it was tapped or came off, and the time to use (\"This keg's Came off must be on or before Nov 14, 2026 3:05 PM\", or \"Tapped must be on or after \u2026\"). **Keg editor: Why it came off** appears as soon as Came off has a date and saves with Save details (before, only a keg already saved as finished showed it, so it took a second edit); Ran dry early stays its own step. Nothing counts differently. test_kegfix covers the search, typed dates, the clash message and the reason.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.7",
+  "notes": "**Month-End reads when a backup was taken from its name** (your report, Dec 1: November's workbook still said \"INCOMPLETE MONTH\" in 1.0.7): data imported before 1.0.6, or by Keg Inventory Manager, has no recorded backup time, so Month-End now reads it from the name of the last backup imported (`sync_state.last_backup_source`, e.g. `2026-12-01_00-44 (folder)`); a month is complete when that is after the month ended. A name without a date changes nothing. test_catchup.py covers both.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.8",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.7_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.7/Bin_and_Barrel_1.0.7_x64-setup.exe",
-      "size": 14046578,
-      "sha256": "91ae8f41d74925cf1d5473ef6d5d5647a012b9bdfa716e9e73e93f8e8f8b79a1"
+      "name": "Bin_and_Barrel_1.0.8_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.8/Bin_and_Barrel_1.0.8_x64-setup.exe",
+      "size": 14043988,
+      "sha256": "178515e7f78a078d26dbbd2a7ac263234f87d8bbcc7836915946621588997202"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.7_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.7/Bin_and_Barrel_1.0.7_amd64.AppImage",
+      "name": "Bin_and_Barrel_1.0.8_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.8/Bin_and_Barrel_1.0.8_amd64.AppImage",
       "size": 84953592,
-      "sha256": "ad4f3d22447341ce913908dca00d95b4f3791a86638a4ec5c5b428319307904a"
+      "sha256": "0db3f05694468dbf5e71f4f550c7d78fd3c08b262460c36af937fbd4dd25814d"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.7_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.7/Bin_and_Barrel_1.0.7_x86_64.rpm",
-      "size": 6362539,
-      "sha256": "d53696121f39892496ada2049073ec20997403e23e478c7f1d5a6a45982b202f"
+      "name": "Bin_and_Barrel_1.0.8_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.8/Bin_and_Barrel_1.0.8_x86_64.rpm",
+      "size": 6360266,
+      "sha256": "d35d6324e28da428a9ec34c6b3735e083f49895e8262f6a19e48e6bf7ca98247"
     }
   }
 }
