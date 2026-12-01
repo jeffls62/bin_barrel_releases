@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "date": "2026-12-01",
-  "notes": "**Month-End reads when a backup was taken from its name** (your report, Dec 1: November's workbook still said \"INCOMPLETE MONTH\" in 1.0.7): data imported before 1.0.6, or by Keg Inventory Manager, has no recorded backup time, so Month-End now reads it from the name of the last backup imported (`sync_state.last_backup_source`, e.g. `2026-12-01_00-44 (folder)`); a month is complete when that is after the month ended. A name without a date changes nothing. test_catchup.py covers both.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.8",
+  "notes": "**Bin & Barrel Server's self-update fixed** (your report, Dec 1: \"stopped with code 2\" on the PMB server). The server ran the Windows installer from inside its own Python, so the installer couldn't replace that Python and its files while they ran, and gave up (nothing was changed; the server kept running). Now the server checks the download, copies the database and keeps its engine for a roll-back as before, then hands over to a script that runs on its own (outside the server task, or as the one-time task \"Bin and Barrel Update\" where Windows doesn't allow that): it stops the task \"Bin and Barrel Server\", waits for this installation's programs to stop (and closes an open Bin & Barrel window), runs the installer silently, notes that the new version must prove it starts, and starts the server task again - also when something failed. Every step goes into `C:\\ProgramData\\BinBarrel\\server_update.log`. The PMB server needs one install by hand to get this version (its 1.0.5 has the old way). New: desktop/tests/test_server_update.py (run by run_all.sh) and the workflow **Server update check** (build-desktop.yml, which replaces the old preview build), which runs the whole update on a GitHub Windows machine.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.9",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.8_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.8/Bin_and_Barrel_1.0.8_x64-setup.exe",
-      "size": 14043988,
-      "sha256": "178515e7f78a078d26dbbd2a7ac263234f87d8bbcc7836915946621588997202"
+      "name": "Bin_and_Barrel_1.0.9_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.9/Bin_and_Barrel_1.0.9_x64-setup.exe",
+      "size": 14048509,
+      "sha256": "059818bf3efe1e9c8ba81d81736a745d16b0505b59460bf653f06415aad57915"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.8_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.8/Bin_and_Barrel_1.0.8_amd64.AppImage",
-      "size": 84953592,
-      "sha256": "0db3f05694468dbf5e71f4f550c7d78fd3c08b262460c36af937fbd4dd25814d"
+      "name": "Bin_and_Barrel_1.0.9_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.9/Bin_and_Barrel_1.0.9_amd64.AppImage",
+      "size": 84949496,
+      "sha256": "68109c1c1a6ee57b30e129ce19276105659eafcb0d13feb96ba204a0465960a4"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.8_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.8/Bin_and_Barrel_1.0.8_x86_64.rpm",
-      "size": 6360266,
-      "sha256": "d35d6324e28da428a9ec34c6b3735e083f49895e8262f6a19e48e6bf7ca98247"
+      "name": "Bin_and_Barrel_1.0.9_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.9/Bin_and_Barrel_1.0.9_x86_64.rpm",
+      "size": 6363855,
+      "sha256": "e4387ea5f58ac3e0eab566effe289a000c5d6766b964099efa1979e3d9cc4c9f"
     }
   }
 }
