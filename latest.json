@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.10",
-  "date": "2026-12-01",
-  "notes": "**Unassigned pours: Why it isn't counted** (your request, Dec 1): a new column says, for a run next to a keg of the same beer (that tap or the same controller, within 3 days), why its pours don't count - the keg was tapped after the run's first pour, came off before its last pour, or covers those times under another PLU - with one button for the fix (move Tapped / Came off, or give the keg this PLU; for a PLU mismatch also Add a past keg). Each fix asks first and is refused with the clash message if another keg was on that tap. **Combine two kegs that were one** (your request, Dec 1: kegs 19 and 38): keg editor \u2192 Combine with another keg (same tap and PLU) \u2192 the kept keg covers both times with both kegs' pours and keeps its own cost and details; the other is removed (new request `/api/combine_kegs`; refused for a moved keg or the other keg's credit). Nothing counts differently. test_kegfix covers both; user guide: Unassigned Pours, Combining Two Kegs.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.10",
+  "version": "1.0.11",
+  "date": "2026-12-02",
+  "notes": "**Imports are all or nothing, with an undo point** (your question, Dec 1): before each import the database is copied next to it (`master_beer.before-import-YYYYMMDD-HHMMSS.sqlite3`, checked; the last 3 kept: restore one to take back a bad import), the import runs on a working copy, and only when all of it succeeded does the working copy go in place, in one step SQLite makes all-or-nothing - a failure or a crash part-way leaves the database exactly as it was (before, an import saved in several steps). Saves from any window, and delivery files, wait for an import in progress instead of running alongside (`DB_WRITE_LOCK`), so none is lost. New test desktop/tests/test_safe_import.py (run by run_all.sh). **Daytime imports** (your request, Dec 1: PourMyBev writes a backup 4-6 times a day): every hour at :30 Bin & Barrel Server imports PourMyBev's newest backup if it is new and at least 10 minutes old, so the tap wall follows busy days (levels, run-out colours, keg swaps from the PMB Wall). Not in the nightly import's hour; only the import - the database copy, the zip for Google Drive and the update check stay once a night, so laptops' own data still refreshes daily. **Settings \u2192 Updates** (server part): \"Import new PourMyBev backups during the day\", on to start, with the last daytime import. The catch-up at start and the daytime imports share one check (`import_if_new`). Nothing counts differently. test_catchup.py covers when it runs, the switch and that no copy is made.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.11",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.10_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.10/Bin_and_Barrel_1.0.10_x64-setup.exe",
-      "size": 14058740,
-      "sha256": "5fd4b65cfed84cc7bbb80a617b4806a1c53d9c2cc2b14463f2c8dda8c3d0ab18"
+      "name": "Bin_and_Barrel_1.0.11_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.11/Bin_and_Barrel_1.0.11_x64-setup.exe",
+      "size": 14062551,
+      "sha256": "b90a8bca037ca23fb8e4af32e2007e830a20ac154ffd66dad0e4e69ff68c9893"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.10_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.10/Bin_and_Barrel_1.0.10_amd64.AppImage",
-      "size": 84965880,
-      "sha256": "d754c9367c2cdb76f59297c0c4f5319c51b73678237d5de250dd62e63c810196"
+      "name": "Bin_and_Barrel_1.0.11_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.11/Bin_and_Barrel_1.0.11_amd64.AppImage",
+      "size": 84969976,
+      "sha256": "d6a90f72ff07f511cef8ccd01631873cbec583fe38f713d9286d19bb89794ef2"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.10_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.10/Bin_and_Barrel_1.0.10_x86_64.rpm",
-      "size": 6381783,
-      "sha256": "83aff6af95c4824c4223abeb4f2b8cc45773cb27baacfe3e0547a2484567b61e"
+      "name": "Bin_and_Barrel_1.0.11_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.11/Bin_and_Barrel_1.0.11_x86_64.rpm",
+      "size": 6383927,
+      "sha256": "7d37f4d64eac2fcfa4ce8ad345967232d7fcbca6b590979204dff023e597a359"
     }
   }
 }
