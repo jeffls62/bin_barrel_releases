@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "date": "2026-12-02",
-  "notes": "**Updates you can't start by accident, and say when they happened** (your reports, Dec 2: WinBoat and CachyOS updated \"without asking\"; CachyOS's update_tried.json shows Update now was chosen at 08:05, most likely by a click meant for the tap wall as the question appeared): the question now appears only once the tap wall is drawn, its buttons wait a second before they can be clicked, and **Later** has the keyboard focus. The first start of a new version shows \"Updated to 1.0.12 (from 1.0.11)\" at the bottom of the tap wall for 15 seconds, with **What's new**. Every install is written to a permanent **update history** in the app's data folder (`update_history.log`: when, what started it - Update now or About - from and to which version, and how it went); About \u2192 **Update history** shows it (the temp folder's update.log, which Windows can clear, stays as Last update attempt). **Menus close when you click elsewhere** (your request, Dec 2): the dock's \u22ef menu, and every menu like it, closes with a click anywhere outside it or Escape, not only by clicking its button again. **Sale reminders** (your request, Dec 2: a keg is put on sale with a dated PMB happy-hour event for its beer): a \"Sales: N things to look at\" box above the taps, and the same line in the tap's window, when a sale **ended while its keg is still on** (within 14 days: extend the event in PMB?) or a keg **came off while its sale still runs** (PMB events are per beer, so they carry over to the next keg: turn it off if that should be full price). Events for every beer (ordinary happy hours) are left out. A line goes by itself once PMB shows the event changed (next import), or with Dismiss (`alert_dismissals`). **PMB price changes are noted** (your request, Dec 2: the keg editor still showed the old price). Each import compares PourMyBev's price for every beer with the last one seen and records a change (new table `price_history`: beer, old and new price, when the backup that first had it was taken) and one Edit log line (\"PMB price change: \u2026 $0.75/oz \u2192 $0.80/oz\"). Only real price changes: happy-hour and sale events are not. **Kegs on tap follow PMB's price** (Retail $/oz) - at every import and whenever the engine starts, so a copy on a laptop shows it at once; finished kegs keep the price they had when they came off. Keg editor: \"Dec 1, 2026: was $0.75, now $0.80\" under Retail $/oz; Keg ledger: a Retail $/oz column with \"\u2191 Dec 1\"; a tap's window: \"Price change: Dec 1, $0.75 \u2192 $0.80/oz (+7%). Since then N oz a day \u2026 against M oz a day before (\u00b1%)\" - the days before are the same weekdays while there are fewer than 7 days since, else the 14 days before. History starts now. No sales, cost or profit figure changes. New test desktop/tests/test_price_history.py.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.12",
+  "notes": "**Save Excel / CSV say why they failed** (your report, Dec 2: \"HTTP 400\" on CachyOS, where openpyxl wasn't installed): a file the engine refuses now shows the engine's own message, e.g. \"Excel export needs the openpyxl package \u2026 Arch / CachyOS: sudo pacman -S python-openpyxl\". **Waste watch is one small button** (your request, Dec 2): at the right end of the tap wall's Show line, \"\u26a0 Waste watch: N\" with what kind; pointing at it lists what it found, clicking it opens Waste watch; no button when there is nothing to look at. Its box above the taps is gone. **Month-End no longer warns \"0 oz / $0.00 of sales are not tied to a keg\"**: the warning needs at least half an ounce or a cent (a stray $0 pour is still listed under Unassigned). Tests: test_kegfix (the message), test_price_history (the warning). **Menus rearranged** (your request, Dec 2): **Settings has tabs** - General, Updates, Distributors, Data & system and PMB server set-up (the last three were their own windows; it opens on the tab used last, and asking for one of them opens Settings on that tab). A **Reports** tile in the dock (index cards) lists Daily sales, Kicked kegs, Unassigned pours and Cards by day. The **\u22ef** menu now holds only Edit log, Refresh from the backup (on My data), Connect to\u2026 and About. **Exit** is a door at the far right of the dock. Every window has a **book** (the user guide) next to its **?** (the legend); the tap wall has both at its top right. The **Waste watch** tile is gone from the dock (its button on the Show line opens it). New icons reports, exit, guide (Fluent Emoji, MIT). test_kegfix checks the dock, the \u22ef menu and the tabs; test_ordering, test_settings and test_server use the tabs. User guide: The Reports and \u22ef More Menus, Settings tabs. **Exit stays at the dock's right edge** (your request, Dec 2): the other icons stay centred. **Planning: Plan from** (your report, Dec 2: on December 1 the plan jumped to Spring 2027 and Winter 2026-27 was gone): choose the first of the three seasons planned - this season (now, with the weeks gone and left) or one of the next three; for this season **Whole season** (13 weeks, as before) or **Remaining season** (only the weeks left: ounces, kegs to buy and profit for those weeks). A new column **May not sell out by the season's end** notes, as advice only: \u26a0 a keg that outlasts the season for a seasonal beer, or its freshness, with a smaller keg that would sell out if the distributor has one (e.g. 'a 1/6 bbl (if available) lasts about 2 weeks - about 3 for the season'); \u26a0 a seasonal beer's last keg left with beer at the season's end; and, in grey, a year-round beer's keg that carries into the next season. Keg size and Kegs to buy are worked out as before. The plan for this season no longer compares with its own first days (only last year's same season). Save Excel saves the seasons chosen, with the notes. test_kegfix covers the picker, Remaining season and the Exit position.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.13",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.12_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.12/Bin_and_Barrel_1.0.12_x64-setup.exe",
-      "size": 14025055,
-      "sha256": "889cedf244917995f37dd63c2df6a7511970cafd008607e58a08ddaa598cdabe"
+      "name": "Bin_and_Barrel_1.0.13_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.13/Bin_and_Barrel_1.0.13_x64-setup.exe",
+      "size": 14042889,
+      "sha256": "1be4963a21b841d51dbf7b5c01f2d46f0b1ad15d7b5196ca947870152fa0c5b0"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.12_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.12/Bin_and_Barrel_1.0.12_amd64.AppImage",
-      "size": 84937208,
-      "sha256": "95630f834ff3c537a6aa0438052462473bf8c38bb01f7b205e44c1bdf14c0101"
+      "name": "Bin_and_Barrel_1.0.13_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.13/Bin_and_Barrel_1.0.13_amd64.AppImage",
+      "size": 84949496,
+      "sha256": "9091ee763658718f0ec9cdfdd36ef8e91ccd50968d43b02f1ffcbbc08f8dad09"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.12_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.12/Bin_and_Barrel_1.0.12_x86_64.rpm",
-      "size": 6347211,
-      "sha256": "923fc998534bb2a822c4b2a97462b30b646b95bd16d50f2899ea3fc587292da2"
+      "name": "Bin_and_Barrel_1.0.13_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.13/Bin_and_Barrel_1.0.13_x86_64.rpm",
+      "size": 6365012,
+      "sha256": "87f79aa790f9921fac335e0880509e33e016ac669f588626d64cb44306f16157"
     }
   }
 }
