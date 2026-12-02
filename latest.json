@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "date": "2026-12-02",
-  "notes": "**Imports are all or nothing, with an undo point** (your question, Dec 1): before each import the database is copied next to it (`master_beer.before-import-YYYYMMDD-HHMMSS.sqlite3`, checked; the last 3 kept: restore one to take back a bad import), the import runs on a working copy, and only when all of it succeeded does the working copy go in place, in one step SQLite makes all-or-nothing - a failure or a crash part-way leaves the database exactly as it was (before, an import saved in several steps). Saves from any window, and delivery files, wait for an import in progress instead of running alongside (`DB_WRITE_LOCK`), so none is lost. New test desktop/tests/test_safe_import.py (run by run_all.sh). **Daytime imports** (your request, Dec 1: PourMyBev writes a backup 4-6 times a day): every hour at :30 Bin & Barrel Server imports PourMyBev's newest backup if it is new and at least 10 minutes old, so the tap wall follows busy days (levels, run-out colours, keg swaps from the PMB Wall). Not in the nightly import's hour; only the import - the database copy, the zip for Google Drive and the update check stay once a night, so laptops' own data still refreshes daily. **Settings \u2192 Updates** (server part): \"Import new PourMyBev backups during the day\", on to start, with the last daytime import. The catch-up at start and the daytime imports share one check (`import_if_new`). Nothing counts differently. test_catchup.py covers when it runs, the switch and that no copy is made.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.11",
+  "notes": "**Updates you can't start by accident, and say when they happened** (your reports, Dec 2: WinBoat and CachyOS updated \"without asking\"; CachyOS's update_tried.json shows Update now was chosen at 08:05, most likely by a click meant for the tap wall as the question appeared): the question now appears only once the tap wall is drawn, its buttons wait a second before they can be clicked, and **Later** has the keyboard focus. The first start of a new version shows \"Updated to 1.0.12 (from 1.0.11)\" at the bottom of the tap wall for 15 seconds, with **What's new**. Every install is written to a permanent **update history** in the app's data folder (`update_history.log`: when, what started it - Update now or About - from and to which version, and how it went); About \u2192 **Update history** shows it (the temp folder's update.log, which Windows can clear, stays as Last update attempt). **Menus close when you click elsewhere** (your request, Dec 2): the dock's \u22ef menu, and every menu like it, closes with a click anywhere outside it or Escape, not only by clicking its button again. **Sale reminders** (your request, Dec 2: a keg is put on sale with a dated PMB happy-hour event for its beer): a \"Sales: N things to look at\" box above the taps, and the same line in the tap's window, when a sale **ended while its keg is still on** (within 14 days: extend the event in PMB?) or a keg **came off while its sale still runs** (PMB events are per beer, so they carry over to the next keg: turn it off if that should be full price). Events for every beer (ordinary happy hours) are left out. A line goes by itself once PMB shows the event changed (next import), or with Dismiss (`alert_dismissals`). **PMB price changes are noted** (your request, Dec 2: the keg editor still showed the old price). Each import compares PourMyBev's price for every beer with the last one seen and records a change (new table `price_history`: beer, old and new price, when the backup that first had it was taken) and one Edit log line (\"PMB price change: \u2026 $0.75/oz \u2192 $0.80/oz\"). Only real price changes: happy-hour and sale events are not. **Kegs on tap follow PMB's price** (Retail $/oz) - at every import and whenever the engine starts, so a copy on a laptop shows it at once; finished kegs keep the price they had when they came off. Keg editor: \"Dec 1, 2026: was $0.75, now $0.80\" under Retail $/oz; Keg ledger: a Retail $/oz column with \"\u2191 Dec 1\"; a tap's window: \"Price change: Dec 1, $0.75 \u2192 $0.80/oz (+7%). Since then N oz a day \u2026 against M oz a day before (\u00b1%)\" - the days before are the same weekdays while there are fewer than 7 days since, else the 14 days before. History starts now. No sales, cost or profit figure changes. New test desktop/tests/test_price_history.py.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.12",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.11_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.11/Bin_and_Barrel_1.0.11_x64-setup.exe",
-      "size": 14062551,
-      "sha256": "b90a8bca037ca23fb8e4af32e2007e830a20ac154ffd66dad0e4e69ff68c9893"
+      "name": "Bin_and_Barrel_1.0.12_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.12/Bin_and_Barrel_1.0.12_x64-setup.exe",
+      "size": 14025055,
+      "sha256": "889cedf244917995f37dd63c2df6a7511970cafd008607e58a08ddaa598cdabe"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.11_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.11/Bin_and_Barrel_1.0.11_amd64.AppImage",
-      "size": 84969976,
-      "sha256": "d6a90f72ff07f511cef8ccd01631873cbec583fe38f713d9286d19bb89794ef2"
+      "name": "Bin_and_Barrel_1.0.12_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.12/Bin_and_Barrel_1.0.12_amd64.AppImage",
+      "size": 84937208,
+      "sha256": "95630f834ff3c537a6aa0438052462473bf8c38bb01f7b205e44c1bdf14c0101"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.11_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.11/Bin_and_Barrel_1.0.11_x86_64.rpm",
-      "size": 6383927,
-      "sha256": "7d37f4d64eac2fcfa4ce8ad345967232d7fcbca6b590979204dff023e597a359"
+      "name": "Bin_and_Barrel_1.0.12_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.12/Bin_and_Barrel_1.0.12_x86_64.rpm",
+      "size": 6347211,
+      "sha256": "923fc998534bb2a822c4b2a97462b30b646b95bd16d50f2899ea3fc587292da2"
     }
   }
 }
