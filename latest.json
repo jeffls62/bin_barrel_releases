@@ -1,27 +1,27 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.13",
-  "date": "2026-12-02",
-  "notes": "**Save Excel / CSV say why they failed** (your report, Dec 2: \"HTTP 400\" on CachyOS, where openpyxl wasn't installed): a file the engine refuses now shows the engine's own message, e.g. \"Excel export needs the openpyxl package \u2026 Arch / CachyOS: sudo pacman -S python-openpyxl\". **Waste watch is one small button** (your request, Dec 2): at the right end of the tap wall's Show line, \"\u26a0 Waste watch: N\" with what kind; pointing at it lists what it found, clicking it opens Waste watch; no button when there is nothing to look at. Its box above the taps is gone. **Month-End no longer warns \"0 oz / $0.00 of sales are not tied to a keg\"**: the warning needs at least half an ounce or a cent (a stray $0 pour is still listed under Unassigned). Tests: test_kegfix (the message), test_price_history (the warning). **Menus rearranged** (your request, Dec 2): **Settings has tabs** - General, Updates, Distributors, Data & system and PMB server set-up (the last three were their own windows; it opens on the tab used last, and asking for one of them opens Settings on that tab). A **Reports** tile in the dock (index cards) lists Daily sales, Kicked kegs, Unassigned pours and Cards by day. The **\u22ef** menu now holds only Edit log, Refresh from the backup (on My data), Connect to\u2026 and About. **Exit** is a door at the far right of the dock. Every window has a **book** (the user guide) next to its **?** (the legend); the tap wall has both at its top right. The **Waste watch** tile is gone from the dock (its button on the Show line opens it). New icons reports, exit, guide (Fluent Emoji, MIT). test_kegfix checks the dock, the \u22ef menu and the tabs; test_ordering, test_settings and test_server use the tabs. User guide: The Reports and \u22ef More Menus, Settings tabs. **Exit stays at the dock's right edge** (your request, Dec 2): the other icons stay centred. **Planning: Plan from** (your report, Dec 2: on December 1 the plan jumped to Spring 2027 and Winter 2026-27 was gone): choose the first of the three seasons planned - this season (now, with the weeks gone and left) or one of the next three; for this season **Whole season** (13 weeks, as before) or **Remaining season** (only the weeks left: ounces, kegs to buy and profit for those weeks). A new column **May not sell out by the season's end** notes, as advice only: \u26a0 a keg that outlasts the season for a seasonal beer, or its freshness, with a smaller keg that would sell out if the distributor has one (e.g. 'a 1/6 bbl (if available) lasts about 2 weeks - about 3 for the season'); \u26a0 a seasonal beer's last keg left with beer at the season's end; and, in grey, a year-round beer's keg that carries into the next season. Keg size and Kegs to buy are worked out as before. The plan for this season no longer compares with its own first days (only last year's same season). Save Excel saves the seasons chosen, with the notes. test_kegfix covers the picker, Remaining season and the Exit position.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.13",
+  "version": "1.0.14",
+  "date": "2026-12-03",
+  "notes": "**Linux AppImage updates: the new version opens once the old one has closed** (your report, Dec 2: on CachyOS the old window stayed behind the new one for a moment). The new AppImage was started straight away while the old app kept its \"Getting the new version\u2026\" window for 2.5 seconds, so both were open together and the new one could find your data still held by the old one. Now a small wait step opens it only after the old app has closed (at most a minute, as the Fedora update already does); `test_update` checks it. **Tests:** `test_mydata` no longer times out now and then: ending the test's WebDriver session sometimes closed only the page and left the app running in the background, still holding your data, so the next start said \"already open with your data\" (the test's log cut that message off; it now shows it). The test now closes the app with Exit, as a person does, and waits until the app and its engine have gone (it fails clearly if they don't). **Tests: Supplier costs and Sales trends pass on any day** (your request, Dec 2): the demo data is made relative to the day it is built, and the two tests expected fixed figures (sales from Nov 1 to 28, a Hazy Days keg received Nov 27). test_trends now compares the last 4 weeks of the demo data and works out the sales expected from its own copy of the data; test_costs receives the new Hazy Days keg on the data's last day and works out the increase from the keg before it, the way Supplier costs does. Checked on demo data made today and as if made on Jan 20, 2027. No program changes.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.14",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.13_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.13/Bin_and_Barrel_1.0.13_x64-setup.exe",
-      "size": 14042889,
-      "sha256": "1be4963a21b841d51dbf7b5c01f2d46f0b1ad15d7b5196ca947870152fa0c5b0"
+      "name": "Bin_and_Barrel_1.0.14_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.14/Bin_and_Barrel_1.0.14_x64-setup.exe",
+      "size": 14052149,
+      "sha256": "c4d08e3df30e67b89846c01f5f450abbbac7cc44d70d37046ed4e438e2adeaf1"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.13_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.13/Bin_and_Barrel_1.0.13_amd64.AppImage",
-      "size": 84949496,
-      "sha256": "9091ee763658718f0ec9cdfdd36ef8e91ccd50968d43b02f1ffcbbc08f8dad09"
+      "name": "Bin_and_Barrel_1.0.14_amd64.AppImage",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.14/Bin_and_Barrel_1.0.14_amd64.AppImage",
+      "size": 84957688,
+      "sha256": "9b4da894424f5a089815ff6f66aadbc6759d6b4e32631206be87f3a16d303028"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.13_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.13/Bin_and_Barrel_1.0.13_x86_64.rpm",
-      "size": 6365012,
-      "sha256": "87f79aa790f9921fac335e0880509e33e016ac669f588626d64cb44306f16157"
+      "name": "Bin_and_Barrel_1.0.14_x86_64.rpm",
+      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.14/Bin_and_Barrel_1.0.14_x86_64.rpm",
+      "size": 6371999,
+      "sha256": "fafca7dd14ccf0fddad844d0eb861eded0df719ad5c0475146eb06ace83ae4cd"
     }
   }
 }
