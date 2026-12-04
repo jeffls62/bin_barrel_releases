@@ -1,27 +1,30 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.16",
-  "date": "2026-12-03",
-  "notes": "**A Profit & Loss for the tap wall** (your request and answers, Dec 3): the Month-End box has a third tab, **P&L**, and the Month-End window a Profit & Loss section - Sales \u2212 COGS = **Gross profit**; your **overhead** lines; **Total overhead**; the beer poured but not sold, at cost (**comps**, **line cleaning**, **unaccounted / waste** after credits - your answer: taken off as cost lines); **Net profit**, for the month and the **year to date**, each with its % of sales (the spreadsheet's totals are Excel formulas). **Settings \u2192 Overhead** (a new tab) is the managed list: + Add a line, Change\u2026, Remove\u2026; three kinds - **Every month** (a dollar amount), **% of sales**, **One month only**; a changed amount applies from a month you choose, so earlier months' P&L stay as they were (Show earlier amounts); Remove\u2026 stops a line from a month or deletes it (a mistake). **Business year starts in** (January) sets the year to date. Sales not tied to a keg carry no cost and stay out, as in the keg rows (the P&L says how much). Overhead is Bin & Barrel's own data: on My Bin & Barrel data it is kept across refreshes. API version 6, database schema 4 (overhead_items). test_kegfix adds lines with the form and checks the window's net profit against the engine's own sums.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.16",
+  "version": "1.0.17",
+  "date": "2026-12-04",
+  "notes": "**Minimum order on the Distributors list** (your request, Dec 3): Settings \u2192 Distributors has a **Minimum order** column on each line - a plain amount (300, $300, 1,250.50) shows as dollars and sorts by amount; other text (5 kegs) shows as typed; none shows as \u2013. The form's hint says so. test_ordering checks it.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.17",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.16_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.16/Bin_and_Barrel_1.0.16_x64-setup.exe",
-      "size": 14274782,
-      "sha256": "41482052b1281063b7e7dec156fb59c7e6f6ce6bfeb3f943d91b6356bd1211a6"
+      "name": "Bin_and_Barrel_1.0.17_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.17/Bin_and_Barrel_1.0.17_x64-setup.exe",
+      "size": 14298447,
+      "sha256": "fc87d0209b460cc827fc6ba83bd51a09f2c99be664a98af70a3125ba2f11eb27",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/832767976"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.16_amd64.AppImage",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.16/Bin_and_Barrel_1.0.16_amd64.AppImage",
-      "size": 85187064,
-      "sha256": "964285f3c90cd4fe1758b88f39242e5ce1f1786ab7790ca9060e88a5e18ee290"
+      "name": "Bin_and_Barrel_1.0.17_amd64.AppImage",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.17/Bin_and_Barrel_1.0.17_amd64.AppImage",
+      "size": 84961784,
+      "sha256": "28a3c0fa8bbe1f6934dc891235ccef7b7d1cfb33461ea6c317c69d6579cc0f23",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/832759209"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.16_x86_64.rpm",
-      "url": "https://raw.githubusercontent.com/jeffls62/bin_barrel_releases/main/files/1.0.16/Bin_and_Barrel_1.0.16_x86_64.rpm",
-      "size": 6610202,
-      "sha256": "cc6c0b9afa33f3e3035e0eaffd91e8befe0af83929c8b882ad925383fd992d04"
+      "name": "Bin_and_Barrel_1.0.17_x86_64.rpm",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.17/Bin_and_Barrel_1.0.17_x86_64.rpm",
+      "size": 6623877,
+      "sha256": "800b02fc98f99d522d4ccce0f8c3f435012b297171e3466aa405cb94397324f4",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/832759401"
     }
   }
 }
