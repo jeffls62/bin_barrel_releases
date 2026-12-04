@@ -1,30 +1,30 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "date": "2026-12-04",
-  "notes": "**Minimum order on the Distributors list** (your request, Dec 3): Settings \u2192 Distributors has a **Minimum order** column on each line - a plain amount (300, $300, 1,250.50) shows as dollars and sorts by amount; other text (5 kegs) shows as typed; none shows as \u2013. The form's hint says so. test_ordering checks it.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.17",
+  "notes": "**A moved keg's old tap stays empty** (your report, Dec 4: Miller Lite moved from tap 9 to tap 1 still showed on tap 9). The Move worked, but until PourMyBev is updated with Configure Valves its backups still show the beer on the old line, and each hourly import put that beer's name back on the old tap (no keg behind it; the keg, its pours and costs were on the new tap all along). The import now keeps the old tap empty until PourMyBev shows something new there. test_move_sync.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.18",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.17_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.17/Bin_and_Barrel_1.0.17_x64-setup.exe",
-      "size": 14298447,
-      "sha256": "fc87d0209b460cc827fc6ba83bd51a09f2c99be664a98af70a3125ba2f11eb27",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/832767976"
+      "name": "Bin_and_Barrel_1.0.18_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.18/Bin_and_Barrel_1.0.18_x64-setup.exe",
+      "size": 14303368,
+      "sha256": "b2a2ea4e8010aede82b9307da1265f524d5e18daac59bf311a6179d43d6fa3da",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/833882795"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.17_amd64.AppImage",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.17/Bin_and_Barrel_1.0.17_amd64.AppImage",
+      "name": "Bin_and_Barrel_1.0.18_amd64.AppImage",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.18/Bin_and_Barrel_1.0.18_amd64.AppImage",
       "size": 84961784,
-      "sha256": "28a3c0fa8bbe1f6934dc891235ccef7b7d1cfb33461ea6c317c69d6579cc0f23",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/832759209"
+      "sha256": "2b88213022bec141afeb0f3178bdcbf39b0d67da57f1eeecac47c7d0e041ace3",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/833875536"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.17_x86_64.rpm",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.17/Bin_and_Barrel_1.0.17_x86_64.rpm",
-      "size": 6623877,
-      "sha256": "800b02fc98f99d522d4ccce0f8c3f435012b297171e3466aa405cb94397324f4",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/832759401"
+      "name": "Bin_and_Barrel_1.0.18_x86_64.rpm",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.18/Bin_and_Barrel_1.0.18_x86_64.rpm",
+      "size": 6625971,
+      "sha256": "fe88f6f1d6c1a249ddb4c63d82b35cf488db12b7434aaeb929bd7db8b7feaa39",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/833875849"
     }
   }
 }
