@@ -1,30 +1,30 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "date": "2026-12-04",
-  "notes": "**Put back on a tap** (your report, Dec 4: while rearranging taps, a Move onto a tap that had a keg finished that keg, and it then couldn't go on another tap). A finished keg's editor has **Put back on a tap**: pick an empty tap (and Back on at, blank = when it came off, or when that tap's last keg left); it goes back on with the same keg number, cost, size and pours so far, off tap only in between. **Undo the last move** makes it finished again. Engine: `put_back_on_tap`, `/api/put_back_on_tap` (API 7), `keg_moves.left_at`. test_put_back, and a check in test_editing.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.20",
+  "notes": "**Rearrange taps** (your request and answers, Dec 4): a **Rearrange taps\u2026** button on the tap wall opens one window with every tap and its keg; pick each keg's new tap - trades and loops in one go, **To the cooler (part-full)**, **Comes off** (with why), and kegs in the cooler or finished in the last 14 days back on. Two kegs on one tap shows a red box and blocks the button; nothing changes until **Rearrange**, and one Undo puts everything back. **A part-full keg back in the cooler** (your answer: still inventory, not waste, written off later if it doesn't go back on): it is \"in the cooler\" (tap 0), Month-End counts what is left as inventory, the Cooler window lists it, Move puts it back on, Write it off finishes it then. **A keg that came off by mistake** goes back on a tap or **in the cooler** from its keg editor in the Keg ledger (Came off and why cleared). **A single Move no longer finishes a keg** (your answer (a)): a keg already on that tap trades places. Engine: `rearrange_taps`, `undo_rearrange` (`/api/rearrange_taps`, `/api/undo_rearrange`, API 8), `tap_rearrangements`, `put_back_on_tap` to tap 0. test_rearrange, and Rearrange checks in test_editing.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.21",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.20_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.20/Bin_and_Barrel_1.0.20_x64-setup.exe",
-      "size": 14318361,
-      "sha256": "35c85ff07190d1a98e645234bb7d6f969eb601e201066aef7249d1b42d078030",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834203625"
+      "name": "Bin_and_Barrel_1.0.21_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.21/Bin_and_Barrel_1.0.21_x64-setup.exe",
+      "size": 14364783,
+      "sha256": "e072ad6a4af8f7b5f6595ae1a2695e79b385348d679ce1625028dd01e33db2ee",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834297784"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.20_amd64.AppImage",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.20/Bin_and_Barrel_1.0.20_amd64.AppImage",
-      "size": 84982264,
-      "sha256": "cd51eb567c33694021fdee3e02836d0d836717b5e9743f33a655123b511789bc",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834192399"
+      "name": "Bin_and_Barrel_1.0.21_amd64.AppImage",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.21/Bin_and_Barrel_1.0.21_amd64.AppImage",
+      "size": 85023224,
+      "sha256": "127ecc7a21692b7d388e297c032928ac7696e6ce09539b6c58fb52e55305a11e",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834294955"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.20_x86_64.rpm",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.20/Bin_and_Barrel_1.0.20_x86_64.rpm",
-      "size": 6646108,
-      "sha256": "9620df6236492705e969f9036c98d4a2b281c051e5c1ee45ea916784e297e59a",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834192560"
+      "name": "Bin_and_Barrel_1.0.21_x86_64.rpm",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.21/Bin_and_Barrel_1.0.21_x86_64.rpm",
+      "size": 6692907,
+      "sha256": "b8d48746db0e6502c972bb16575fac0d3965cd724d204e84fa640ecefd78fa9c",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834295207"
     }
   }
 }
