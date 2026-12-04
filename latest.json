@@ -1,30 +1,30 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "date": "2026-12-04",
-  "notes": "**A moved keg's old tap stays empty** (your report, Dec 4: Miller Lite moved from tap 9 to tap 1 still showed on tap 9). The Move worked, but until PourMyBev is updated with Configure Valves its backups still show the beer on the old line, and each hourly import put that beer's name back on the old tap (no keg behind it; the keg, its pours and costs were on the new tap all along). The import now keeps the old tap empty until PourMyBev shows something new there. test_move_sync.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.18",
+  "notes": "**Cider and Cocktail categories, matching PourMyBev** (your answers, Dec 4). The categories are now **Beer, Cider, Cocktail, Wine and Non-Alcoholic**, the same as PourMyBev's product types (Kombucha and Coffee count as Non-Alcoholic); every drop-down that picks a category has the same list. **Liquor is now Cocktail**: on first start every keg, bottle and product marked Liquor becomes Cocktail (one line in the edit log), and the 354 oz size is named Cocktail. The **Brief Report** has Cider and Cocktail sections (Beer, Cider, Cocktail, Wine, Non Alcoholic Bev). A product whose **PourMyBev type** is set or changed (other than Beer) gets a line in the edit log and a note after the import, e.g. \"PourMyBev type 3 (Cocktail) on 'House Margarita' - counted as Cocktail\", so the type numbers can be checked; an unknown number says so.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.19",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.18_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.18/Bin_and_Barrel_1.0.18_x64-setup.exe",
-      "size": 14303368,
-      "sha256": "b2a2ea4e8010aede82b9307da1265f524d5e18daac59bf311a6179d43d6fa3da",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/833882795"
+      "name": "Bin_and_Barrel_1.0.19_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.19/Bin_and_Barrel_1.0.19_x64-setup.exe",
+      "size": 14313379,
+      "sha256": "ddf1f4831dc9711f2e1a13f4f7377ff87ab5569c0a495476eb4bc7761eac48f2",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834127765"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.18_amd64.AppImage",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.18/Bin_and_Barrel_1.0.18_amd64.AppImage",
-      "size": 84961784,
-      "sha256": "2b88213022bec141afeb0f3178bdcbf39b0d67da57f1eeecac47c7d0e041ace3",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/833875536"
+      "name": "Bin_and_Barrel_1.0.19_amd64.AppImage",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.19/Bin_and_Barrel_1.0.19_amd64.AppImage",
+      "size": 84974072,
+      "sha256": "b6f6190f753580e06786e9af04566b3e35cb496106c8b0b42c5aa55a4a9fdde7",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834111207"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.18_x86_64.rpm",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.18/Bin_and_Barrel_1.0.18_x86_64.rpm",
-      "size": 6625971,
-      "sha256": "fe88f6f1d6c1a249ddb4c63d82b35cf488db12b7434aaeb929bd7db8b7feaa39",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/833875849"
+      "name": "Bin_and_Barrel_1.0.19_x86_64.rpm",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.19/Bin_and_Barrel_1.0.19_x86_64.rpm",
+      "size": 6640872,
+      "sha256": "4f867f67406ae54fe711127af3bd2fefda76822f1f5719d531891c0c791baa82",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834111454"
     }
   }
 }
