@@ -1,30 +1,30 @@
 {
   "product": "Bin & Barrel",
-  "version": "1.0.21",
-  "date": "2026-12-04",
-  "notes": "**Rearrange taps** (your request and answers, Dec 4): a **Rearrange taps\u2026** button on the tap wall opens one window with every tap and its keg; pick each keg's new tap - trades and loops in one go, **To the cooler (part-full)**, **Comes off** (with why), and kegs in the cooler or finished in the last 14 days back on. Two kegs on one tap shows a red box and blocks the button; nothing changes until **Rearrange**, and one Undo puts everything back. **A part-full keg back in the cooler** (your answer: still inventory, not waste, written off later if it doesn't go back on): it is \"in the cooler\" (tap 0), Month-End counts what is left as inventory, the Cooler window lists it, Move puts it back on, Write it off finishes it then. **A keg that came off by mistake** goes back on a tap or **in the cooler** from its keg editor in the Keg ledger (Came off and why cleared). **A single Move no longer finishes a keg** (your answer (a)): a keg already on that tap trades places. Engine: `rearrange_taps`, `undo_rearrange` (`/api/rearrange_taps`, `/api/undo_rearrange`, API 8), `tap_rearrangements`, `put_back_on_tap` to tap 0. test_rearrange, and Rearrange checks in test_editing.",
-  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.21",
+  "version": "1.0.22",
+  "date": "2026-12-05",
+  "notes": "**Wall pricing** (your request and answers, Dec 5): **Reports \u2192 Wall pricing** lists every keg on tap - Tap, Beverage, **Type** (Beer, Cider, Cocktail, Wine, Non-Alcoholic), **Style** (PourMyBev's), Brewery, Keg size, Keg cost, **Cost / oz** (over the ounces it can sell after line cleaning; point at it for the workings), **Price for margin**, **Price now** (PourMyBev's, red when below) and **Margin now**. **Gross margin wanted** at the top re-prices every keg as you type (only this report; **Make N% my target margin** saves it to Settings); Show one type; Save for Excel\u2026 (CSV) and Print\u2026. **Line cleaning in the price for your margin is now one cleaning every two weeks** (your answers: everywhere, part of two weeks rounded up): cleanings = the days the keg should last \u00f7 14, rounded up (at least one) \u00d7 Settings' beer lost per line each cleaning - in Wall pricing, the keg windows, Cooler and Keg ledger (before: cleaning ounces per day from the data). With an older server engine the app falls back to the old sum. test_wall_pricing, and Wall pricing checks in test_kegfix.",
+  "release_page": "https://github.com/jeffls62/bin_barrel_releases/releases/tag/v1.0.22",
   "files": {
     "windows_installer": {
-      "name": "Bin_and_Barrel_1.0.21_x64-setup.exe",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.21/Bin_and_Barrel_1.0.21_x64-setup.exe",
-      "size": 14364783,
-      "sha256": "e072ad6a4af8f7b5f6595ae1a2695e79b385348d679ce1625028dd01e33db2ee",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834297784"
+      "name": "Bin_and_Barrel_1.0.22_x64-setup.exe",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.22/Bin_and_Barrel_1.0.22_x64-setup.exe",
+      "size": 14522785,
+      "sha256": "80a3ff2d282894ea61af825e85063d544ab42fc0b0bf41d85a4d6c132b237434",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/838285713"
     },
     "linux_appimage": {
-      "name": "Bin_and_Barrel_1.0.21_amd64.AppImage",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.21/Bin_and_Barrel_1.0.21_amd64.AppImage",
-      "size": 85023224,
-      "sha256": "127ecc7a21692b7d388e297c032928ac7696e6ce09539b6c58fb52e55305a11e",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834294955"
+      "name": "Bin_and_Barrel_1.0.22_amd64.AppImage",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.22/Bin_and_Barrel_1.0.22_amd64.AppImage",
+      "size": 85182968,
+      "sha256": "c46441e51b15f2fc9e3fad64664d5f5c362bc628778dc6e771e78a413160ddc4",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/838275571"
     },
     "linux_rpm": {
-      "name": "Bin_and_Barrel_1.0.21_x86_64.rpm",
-      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.21/Bin_and_Barrel_1.0.21_x86_64.rpm",
-      "size": 6692907,
-      "sha256": "b8d48746db0e6502c972bb16575fac0d3965cd724d204e84fa640ecefd78fa9c",
-      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/834295207"
+      "name": "Bin_and_Barrel_1.0.22_x86_64.rpm",
+      "url": "https://github.com/jeffls62/bin_barrel_releases/releases/download/v1.0.22/Bin_and_Barrel_1.0.22_x86_64.rpm",
+      "size": 6853234,
+      "sha256": "030460a255d94da075c5180f40a1d43888c2ed9d4ad96424f3d030c6b8fcdfff",
+      "api_url": "https://api.github.com/repos/jeffls62/bin_barrel_releases/releases/assets/838275686"
     }
   }
 }
